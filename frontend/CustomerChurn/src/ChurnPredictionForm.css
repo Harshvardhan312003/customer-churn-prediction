@@ -1,0 +1,122 @@
+.churn-prediction-container {
+    background-color: #ffffff;
+    padding: 30px;
+    border-radius: 12px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.12);
+    width: 100%;
+    max-width: 550px;
+    margin: 20px auto;
+    text-align: left;
+    transition: all 0.3s ease-in-out; 
+}
+
+.title {
+    color: #007bff;
+    margin-bottom: 15px;
+    font-size: 2.5em; 
+    font-weight: 700;
+    text-align: center;
+    letter-spacing: -0.5px;
+}
+
+.description {
+    color: #666;
+    margin-bottom: 30px;
+    font-size: 1.15em; 
+    text-align: center;
+    line-height: 1.5;
+}
+
+.prediction-form {
+    display: grid; 
+    grid-template-columns: 1fr; 
+    gap: 20px; 
+}
+
+.form-group {
+    margin-bottom: 0; 
+}
+
+.prediction-form label {
+    display: block;
+    margin-bottom: 8px;
+    font-weight: bold;
+    color: #333;
+    font-size: 1em;
+}
+
+.prediction-form input[type="number"],
+.prediction-form select {
+    width: 100%; 
+    padding: 12px;
+    border: 1px solid #cce0f0; 
+    border-radius: 8px;
+    font-size: 1em;
+    box-sizing: border-box;
+    transition: border-color 0.2s ease-in-out, box-shadow 0.2s ease-in-out;
+    background-color: #fdfefe;
+}
+
+.prediction-form input[type="number"]:focus,
+.prediction-form select:focus {
+    border-color: #007bff;
+    outline: none;
+    box-shadow: 0 0 0 3px rgba(0, 123, 255, 0.2);
+}
+
+.prediction-form small {
+    display: block;
+    color: #888;
+    font-size: 0.8em; /* Slightly smaller hint text */
+    margin-top: 5px;
+}
+
+.submit-button {
+    grid-column: 1 / -1; /* Make button span all columns in the grid */
+    padding: 15px 25px; /* More generous padding */
+    background-color: #007bff;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    font-size: 1.15em;
+    font-weight: bold;
+    cursor: pointer;
+    transition: background-color 0.2s ease-in-out, transform 0.1s ease, box-shadow 0.2s ease-in-out;
+    margin-top: 15px;
+    box-shadow: 0 4px 15px rgba(0, 123, 255, 0.2);
+}
+
+.submit-button:hover:not(:disabled) {
+    background-color: #0056b3;
+    transform: translateY(-3px); /* More pronounced lift effect */
+    box-shadow: 0 6px 20px rgba(0, 123, 255, 0.3);
+}
+
+.submit-button:disabled {
+    background-color: #cccccc;
+    cursor: not-allowed;
+    box-shadow: none;
+}
+
+.message {
+    padding: 18px; /* More padding for messages */
+    border-radius: 10px;
+    margin-top: 30px;
+    font-size: 1.1em;
+    text-align: center;
+    font-weight: bold;
+    line-height: 1.4;
+}
+
+.error-message {
+    background-color: #fdeaea; /* Lighter red background */
+    color: #d8000c; /* Stronger red text */
+    border: 1px solid #fbc2c4;
+}
+
+.result-message {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
